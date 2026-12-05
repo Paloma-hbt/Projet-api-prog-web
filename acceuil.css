@@ -1,0 +1,41 @@
+body {
+    background-color: #17171C;
+}
+
+p {
+    color: #FFF0C3;
+}
+
+h1 {
+    color: #6594D4;
+    text-align: center;
+    font-size: 4rem;
+}
+
+.texte2 {
+    text-align: right;
+    font-size: 1.6rem;
+
+}
+
+.texte1 {
+    font-size: 1.6rem;
+}
+
+.paragraphe_fin {
+    text-align: center;
+
+}
+
+.bordure {
+    border: 4px solid #FFF0C3;
+}
+
+.button_principal {
+    background-color: #6594D4;
+    border-radius: 6px;
+    height: 70px;
+    width: 300px;
+    text-align: center;
+    padding-top: 3rem;
+}
