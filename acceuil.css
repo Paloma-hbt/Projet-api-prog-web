@@ -1,3 +1,20 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    margin: 0;
+}
+
+.bordure {
+    margin: auto;
+    height: 100vh;
+    width: 100vh;
+    max-width: 1000px;
+}
+
 body {
     background-color: #17171C;
 }
@@ -33,9 +50,30 @@ h1 {
 
 .button_principal {
     background-color: #6594D4;
-    border-radius: 6px;
+    border: none;
+    border-radius: 10px;
     height: 70px;
     width: 300px;
-    text-align: center;
-    padding-top: 3rem;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #FFF0C3;
+    top: 50%;
+    left: 50%;
+    margin: auto;
+
+}
+
+.button_principal:hover {
+    background-color: #407fd7;
+    transform: translateY(-1px);
+}
+
+.button_principal a {
+    text-decoration: none;
+    color: #FFF0C3;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
 }
